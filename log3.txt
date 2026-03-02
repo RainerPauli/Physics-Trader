@@ -1,0 +1,787 @@
+PS E:\Physics-trader\mee> cargo run --release
+   Compiling mee_backtest v4.5.8 (E:\Physics-trader\mee)
+    Finished `release` profile [optimized] target(s) in 5.55s
+     Running `target\release\mee_backtest.exe`
+--- 🛡️ Allianz MEE v4.5.8 Deep Fusion [Hardened Hybrid] ---
+🔬 PEP Präzisions-Check (Ziel: 1.00e-9)
+   π = 3.1415926536  |  Fehler: 3.38e-11
+   e = 2.7182818284  |  Fehler: 1.23e-11
+   φ = 1.6180339890  |  Fehler: 2.08e-10
+   e^π/φ = 14.301735  |  √(φ·π) = 2.254596
+   PDF-Resonanz σ-Anker = 0.714279  (Signal-Filter < σ wird verworfen)
+🔍 Phase 1: Hardened Evolution mit Horizon-Split (Kerne: 12)...
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        0.0009
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.004 mrp=-0.072 ent=0.998 fk=0.691 si=0.188
+Signal  vel=0.015 acc=0.029 ofi=0.000 vr=0.464 ld=0.000
+Kyb     harm=0.958 res=1.000 zng=0.001 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=0.0009 score=0.0009 k=0.620
+    🏅 Memory #2: fit=0.0009 score=0.0009 k=0.605
+    🏅 Memory #3: fit=0.0009 score=0.0009 k=0.590
+   ✅ HYPE | fit=0.0009 | train=800 | oos=76912
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        0.0051
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.003 mrp=-1.178 ent=0.976 fk=0.465 si=0.750
+Signal  vel=-0.017 acc=0.000 ofi=0.000 vr=0.631 ld=0.000
+Kyb     harm=0.900 res=1.000 zng=-0.020 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=0.0051 score=0.0051 k=0.621
+    🏅 Memory #2: fit=0.0051 score=0.0051 k=0.597
+    🏅 Memory #3: fit=0.0051 score=0.0051 k=0.583
+   ✅ ETH | fit=0.0051 | train=800 | oos=34038
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        -1.0000
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.002 mrp=-1.439 ent=0.985 fk=0.513 si=0.288
+Signal  vel=-0.011 acc=-0.005 ofi=0.000 vr=0.373 ld=0.000
+Kyb     harm=0.928 res=1.000 zng=-0.016 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=-1.0000 score=-1.0000 k=0.860
+    🏅 Memory #2: fit=-1.0000 score=-1.0000 k=0.845
+    🏅 Memory #3: fit=-1.0000 score=-1.0000 k=0.830
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        -1.0000
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.009 mrp=-0.868 ent=0.993 fk=0.572 si=0.332
+Signal  vel=-0.025 acc=-0.071 ofi=0.000 vr=0.555 ld=0.000
+Kyb     harm=0.957 res=1.000 zng=-0.022 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=-1.0000 score=-1.0000 k=0.860
+    🏅 Memory #2: fit=-1.0000 score=-1.0000 k=0.845
+    🏅 Memory #3: fit=-1.0000 score=-1.0000 k=0.830
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        -1.0000
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.006 mrp=0.688 ent=0.992 fk=0.427 si=0.287
+Signal  vel=0.023 acc=0.000 ofi=0.000 vr=0.592 ld=0.000
+Kyb     harm=0.946 res=1.000 zng=-0.016 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=-1.0000 score=-1.0000 k=0.860
+    🏅 Memory #2: fit=-1.0000 score=-1.0000 k=0.845
+    🏅 Memory #3: fit=-1.0000 score=-1.0000 k=0.830
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        -1.0000
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.004 mrp=-1.877 ent=0.983 fk=0.631 si=0.397
+Signal  vel=0.081 acc=0.089 ofi=0.000 vr=0.450 ld=0.000
+Kyb     harm=0.953 res=1.000 zng=0.152 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=-1.0000 score=-1.0000 k=0.860
+    🏅 Memory #2: fit=-1.0000 score=-1.0000 k=0.845
+    🏅 Memory #3: fit=-1.0000 score=-1.0000 k=0.830
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        -1.0000
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.008 mrp=-2.721 ent=0.994 fk=0.503 si=0.317
+Signal  vel=0.017 acc=0.178 ofi=0.000 vr=0.702 ld=0.000
+Kyb     harm=0.958 res=1.000 zng=0.046 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=-1.0000 score=-1.0000 k=0.860
+    🏅 Memory #2: fit=-1.0000 score=-1.0000 k=0.845
+    🏅 Memory #3: fit=-1.0000 score=-1.0000 k=0.830
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        -1.0000
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.022 mrp=-4.145 ent=0.976 fk=0.542 si=1.000
+Signal  vel=-0.230 acc=-0.230 ofi=0.000 vr=1.282 ld=0.000
+Kyb     harm=0.945 res=1.000 zng=-0.955 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=-1.0000 score=-1.0000 k=0.860
+    🏅 Memory #2: fit=-1.0000 score=-1.0000 k=0.845
+    🏅 Memory #3: fit=-1.0000 score=-1.0000 k=0.830
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        -1.0000
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.002 mrp=-1.221 ent=1.000 fk=0.452 si=1.000
+Signal  vel=0.040 acc=0.080 ofi=0.000 vr=0.202 ld=0.000
+Kyb     harm=0.964 res=1.000 zng=0.049 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=-1.0000 score=-1.0000 k=0.860
+    🏅 Memory #2: fit=-1.0000 score=-1.0000 k=0.845
+    🏅 Memory #3: fit=-1.0000 score=-1.0000 k=0.830
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        -1.0000
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.004 mrp=-0.568 ent=0.945 fk=0.694 si=1.000
+Signal  vel=0.000 acc=0.022 ofi=0.000 vr=0.936 ld=0.000
+Kyb     harm=0.953 res=1.000 zng=0.000 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=-1.0000 score=-1.0000 k=0.860
+    🏅 Memory #2: fit=-1.0000 score=-1.0000 k=0.845
+    🏅 Memory #3: fit=-1.0000 score=-1.0000 k=0.830
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        0.0104
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.010 mrp=-2.973 ent=1.000 fk=0.684 si=0.273
+Signal  vel=-0.085 acc=-0.085 ofi=0.000 vr=0.191 ld=0.000
+Kyb     harm=0.960 res=1.000 zng=-0.252 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=0.0104 score=0.0104 k=0.612
+    🏅 Memory #2: fit=0.0104 score=0.0104 k=0.589
+    🏅 Memory #3: fit=0.0104 score=0.0104 k=0.577
+   ✅ ZEC | fit=0.0104 | train=800 | oos=68278
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        -1.0000
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.008 mrp=-0.487 ent=1.000 fk=0.580 si=0.258
+Signal  vel=-0.014 acc=0.058 ofi=0.000 vr=0.243 ld=0.000
+Kyb     harm=0.955 res=1.000 zng=-0.007 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=-1.0000 score=-1.0000 k=0.860
+    🏅 Memory #2: fit=-1.0000 score=-1.0000 k=0.845
+    🏅 Memory #3: fit=-1.0000 score=-1.0000 k=0.830
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        -1.0000
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.003 mrp=-1.773 ent=0.990 fk=0.620 si=1.000
+Signal  vel=-0.032 acc=-0.021 ofi=0.000 vr=0.316 ld=0.000
+Kyb     harm=0.952 res=1.000 zng=-0.056 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=-1.0000 score=-1.0000 k=0.860
+    🏅 Memory #2: fit=-1.0000 score=-1.0000 k=0.845
+    🏅 Memory #3: fit=-1.0000 score=-1.0000 k=0.830
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        -1.0000
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.008 mrp=-2.336 ent=0.999 fk=0.558 si=0.283
+Signal  vel=0.088 acc=0.013 ofi=0.000 vr=0.285 ld=0.000
+Kyb     harm=0.988 res=1.000 zng=0.205 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=-1.0000 score=-1.0000 k=0.860
+    🏅 Memory #2: fit=-1.0000 score=-1.0000 k=0.845
+    🏅 Memory #3: fit=-1.0000 score=-1.0000 k=0.830
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        0.0077
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.009 mrp=-2.171 ent=1.000 fk=0.548 si=0.303
+Signal  vel=-0.010 acc=-0.262 ofi=0.000 vr=0.198 ld=0.000
+Kyb     harm=0.944 res=1.000 zng=-0.022 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=0.0077 score=0.0077 k=0.561
+    🏅 Memory #2: fit=0.0077 score=0.0077 k=0.544
+    🏅 Memory #3: fit=0.0077 score=0.0077 k=0.538
+   ✅ BCH | fit=0.0077 | train=800 | oos=32101
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        -1.0000
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.004 mrp=-0.588 ent=0.987 fk=0.549 si=0.468
+Signal  vel=0.090 acc=0.361 ofi=0.000 vr=0.825 ld=0.000
+Kyb     harm=0.960 res=1.000 zng=0.053 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=-1.0000 score=-1.0000 k=0.860
+    🏅 Memory #2: fit=-1.0000 score=-1.0000 k=0.845
+    🏅 Memory #3: fit=-1.0000 score=-1.0000 k=0.830
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        0.0113
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.006 mrp=-0.400 ent=0.998 fk=0.520 si=0.293
+Signal  vel=0.051 acc=0.085 ofi=0.000 vr=0.470 ld=0.000
+Kyb     harm=0.963 res=1.000 zng=0.020 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=0.0113 score=0.0113 k=0.510
+    🏅 Memory #2: fit=0.0113 score=0.0113 k=0.500
+    🏅 Memory #3: fit=0.0113 score=0.0113 k=0.500
+   ✅ TAO | fit=0.0113 | train=800 | oos=42446
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        -1.0000
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.002 mrp=1.152 ent=0.980 fk=0.632 si=0.385
+Signal  vel=0.141 acc=0.117 ofi=0.000 vr=0.575 ld=0.000
+Kyb     harm=0.961 res=1.000 zng=-0.162 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=-1.0000 score=-1.0000 k=0.860
+    🏅 Memory #2: fit=-1.0000 score=-1.0000 k=0.845
+    🏅 Memory #3: fit=-1.0000 score=-1.0000 k=0.830
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        -1.0000
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.005 mrp=-2.336 ent=0.999 fk=0.623 si=0.252
+Signal  vel=0.000 acc=0.047 ofi=0.000 vr=0.403 ld=0.000
+Kyb     harm=0.955 res=1.000 zng=0.000 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=-1.0000 score=-1.0000 k=0.860
+    🏅 Memory #2: fit=-1.0000 score=-1.0000 k=0.845
+    🏅 Memory #3: fit=-1.0000 score=-1.0000 k=0.830
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        -1.0000
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.003 mrp=-0.679 ent=0.983 fk=0.464 si=1.000
+Signal  vel=0.000 acc=-0.139 ofi=0.000 vr=0.238 ld=0.000
+Kyb     harm=0.941 res=1.000 zng=0.000 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=-1.0000 score=-1.0000 k=0.860
+    🏅 Memory #2: fit=-1.0000 score=-1.0000 k=0.845
+    🏅 Memory #3: fit=-1.0000 score=-1.0000 k=0.830
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        -1.0000
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.005 mrp=-1.552 ent=0.997 fk=0.542 si=0.441
+Signal  vel=0.123 acc=0.000 ofi=0.000 vr=1.202 ld=0.000
+Kyb     harm=0.922 res=1.000 zng=0.191 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=-1.0000 score=-1.0000 k=0.860
+    🏅 Memory #2: fit=-1.0000 score=-1.0000 k=0.845
+    🏅 Memory #3: fit=-1.0000 score=-1.0000 k=0.830
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        0.0110
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.005 mrp=-2.382 ent=1.000 fk=0.538 si=1.000
+Signal  vel=-0.024 acc=0.000 ofi=0.000 vr=0.136 ld=0.000
+Kyb     harm=0.951 res=1.000 zng=-0.057 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=0.0110 score=0.0110 k=0.622
+    🏅 Memory #2: fit=0.0110 score=0.0110 k=0.598
+    🏅 Memory #3: fit=0.0110 score=0.0110 k=0.585
+   ✅ AAVE | fit=0.0110 | train=800 | oos=43684
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        -1.0000
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.002 mrp=-1.586 ent=0.974 fk=0.533 si=1.000
+Signal  vel=0.005 acc=0.000 ofi=0.000 vr=0.239 ld=0.000
+Kyb     harm=0.944 res=1.000 zng=0.009 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=-1.0000 score=-1.0000 k=0.860
+    🏅 Memory #2: fit=-1.0000 score=-1.0000 k=0.845
+    🏅 Memory #3: fit=-1.0000 score=-1.0000 k=0.830
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        -1.0000
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.001 mrp=-1.176 ent=0.975 fk=0.504 si=0.329
+Signal  vel=-0.063 acc=-0.009 ofi=0.000 vr=0.424 ld=0.000
+Kyb     harm=0.938 res=1.000 zng=-0.074 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=-1.0000 score=-1.0000 k=0.860
+    🏅 Memory #2: fit=-1.0000 score=-1.0000 k=0.845
+    🏅 Memory #3: fit=-1.0000 score=-1.0000 k=0.830
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        -1.0000
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.006 mrp=-1.890 ent=0.999 fk=0.779 si=0.364
+Signal  vel=-0.041 acc=0.030 ofi=0.000 vr=0.116 ld=0.000
+Kyb     harm=0.951 res=1.000 zng=-0.077 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=-1.0000 score=-1.0000 k=0.860
+    🏅 Memory #2: fit=-1.0000 score=-1.0000 k=0.845
+    🏅 Memory #3: fit=-1.0000 score=-1.0000 k=0.830
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        -1.0000
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.034 mrp=0.049 ent=0.998 fk=0.629 si=0.293
+Signal  vel=-0.052 acc=-0.089 ofi=0.000 vr=0.569 ld=0.000
+Kyb     harm=0.963 res=1.000 zng=0.003 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=-1.0000 score=-1.0000 k=0.860
+    🏅 Memory #2: fit=-1.0000 score=-1.0000 k=0.845
+    🏅 Memory #3: fit=-1.0000 score=-1.0000 k=0.830
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        -1.0000
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.004 mrp=-0.944 ent=0.998 fk=0.651 si=0.288
+Signal  vel=0.093 acc=-0.008 ofi=0.000 vr=0.360 ld=0.000
+Kyb     harm=0.974 res=1.000 zng=0.088 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=-1.0000 score=-1.0000 k=0.860
+    🏅 Memory #2: fit=-1.0000 score=-1.0000 k=0.845
+    🏅 Memory #3: fit=-1.0000 score=-1.0000 k=0.830
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        -1.0000
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.007 mrp=-1.788 ent=0.988 fk=0.502 si=0.294
+Signal  vel=0.010 acc=-0.094 ofi=0.000 vr=0.671 ld=0.000
+Kyb     harm=0.957 res=1.000 zng=0.018 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=-1.0000 score=-1.0000 k=0.860
+    🏅 Memory #2: fit=-1.0000 score=-1.0000 k=0.845
+    🏅 Memory #3: fit=-1.0000 score=-1.0000 k=0.830
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        -1.0000
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.001 mrp=-1.085 ent=0.995 fk=0.478 si=1.000
+Signal  vel=-0.016 acc=-0.049 ofi=0.000 vr=0.636 ld=0.000
+Kyb     harm=0.942 res=1.000 zng=-0.018 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=-1.0000 score=-1.0000 k=0.860
+    🏅 Memory #2: fit=-1.0000 score=-1.0000 k=0.845
+    🏅 Memory #3: fit=-1.0000 score=-1.0000 k=0.830
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        -1.0000
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.017 mrp=-1.824 ent=0.993 fk=0.537 si=0.307
+Signal  vel=0.000 acc=-0.085 ofi=0.000 vr=0.412 ld=0.000
+Kyb     harm=0.974 res=1.000 zng=0.000 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=-1.0000 score=-1.0000 k=0.860
+    🏅 Memory #2: fit=-1.0000 score=-1.0000 k=0.845
+    🏅 Memory #3: fit=-1.0000 score=-1.0000 k=0.830
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        -1.0000
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.006 mrp=1.065 ent=0.964 fk=0.743 si=0.223
+Signal  vel=0.025 acc=0.025 ofi=0.000 vr=0.487 ld=0.000
+Kyb     harm=0.950 res=1.000 zng=-0.027 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=-1.0000 score=-1.0000 k=0.860
+    🏅 Memory #2: fit=-1.0000 score=-1.0000 k=0.845
+    🏅 Memory #3: fit=-1.0000 score=-1.0000 k=0.830
+📊 DATA-HORIZON: 6 Assets qualifiziert → Top 6 selektiert
+
+🚀 Starte kybernetische Überwachung (120901 OOS-Events)...
+
+🌱 ENTRY: TAO | Dir: SHORT | Lev: 2.1x | Ent: 0.498 | Gate: 0.351
+
+🏁 EXIT-AUDIT: TAO | ❌ LOSS
+   Ursache:   👻 Ghost-Spike
+   PnL:       $-0.43 (-0.58%) | Balance: $99.57
+   Haltezeit: 327621ms
+   📊 PHYSIK-VERGLEICH (Entry → Exit):
+      MRP:     +0.100 → +0.100  +0.000
+      Entropy:  0.498 →  0.531  +0.033
+      Harmony:  0.796 →  0.377  -0.419
+      Ghost:    0.077 →  0.676  +0.599
+      Spread-Eff: 0.0002 → 0.0002
+      OI-Vel:  -0.100 → -0.100
+      Funding: +0.0000 → +0.0000
+      Kyb:      0.478 →  0.226
+      LiqEcho:  1.000 →  1.000
+      Velocity:+0.000 → +0.000
+
+🌱 ENTRY: TAO | Dir: SHORT | Lev: 2.1x | Ent: 0.531 | Gate: 0.355
+
+🏁 EXIT-AUDIT: TAO | ❌ LOSS
+   Ursache:   👻 Ghost-Spike
+   PnL:       $-0.39 (-0.53%) | Balance: $99.18
+   Haltezeit: 327621ms
+   📊 PHYSIK-VERGLEICH (Entry → Exit):
+      MRP:     +0.100 → +0.100  +0.000
+      Entropy:  0.531 →  0.498  -0.033
+      Harmony:  0.819 →  0.342  -0.477
+      Ghost:    0.044 →  0.725  +0.681
+      Spread-Eff: 0.0002 → 0.0002
+      OI-Vel:  -0.100 → +0.100
+      Funding: +0.0000 → +0.0000
+      Kyb:      0.491 →  0.205
+      LiqEcho:  1.000 →  1.000
+      Velocity:+0.000 → -0.000
+
+🌱 ENTRY: TAO | Dir: SHORT | Lev: 2.1x | Ent: 0.465 | Gate: 0.377
+
+🏁 EXIT-AUDIT: TAO | ❌ LOSS
+   Ursache:   👻 Ghost-Spike
+   PnL:       $-0.22 (-0.30%) | Balance: $98.96
+   Haltezeit: 327621ms
+   📊 PHYSIK-VERGLEICH (Entry → Exit):
+      MRP:     +0.100 → +0.100  +0.000
+      Entropy:  0.465 →  0.531  +0.065
+      Harmony:  0.847 →  0.519  -0.328
+      Ghost:    0.004 →  0.472  +0.469
+      Spread-Eff: 0.0001 → 0.0002
+      OI-Vel:  -0.100 → +0.100
+      Funding: +0.0000 → +0.0000
+      Kyb:      0.508 →  0.312
+      LiqEcho:  1.000 →  1.000
+      Velocity:+0.000 → -0.000
+
+🌱 ENTRY: TAO | Dir: SHORT | Lev: 2.1x | Ent: 0.465 | Gate: 0.367
+
+🏁 EXIT-AUDIT: TAO | ❌ LOSS
+   Ursache:   👻 Ghost-Spike
+   PnL:       $-0.22 (-0.30%) | Balance: $98.75
+   Haltezeit: 327621ms
+   📊 PHYSIK-VERGLEICH (Entry → Exit):
+      MRP:     +0.100 → +0.100  +0.000
+      Entropy:  0.465 →  0.433  -0.033
+      Harmony:  0.824 →  0.569  -0.255
+      Ghost:    0.037 →  0.401  +0.364
+      Spread-Eff: 0.0001 → 0.0001
+      OI-Vel:  -0.100 → -0.100
+      Funding: +0.0000 → +0.0000
+      Kyb:      0.494 →  0.341
+      LiqEcho:  1.000 →  1.000
+      Velocity:+0.000 → +0.000
+
+🌱 ENTRY: TAO | Dir: SHORT | Lev: 2.1x | Ent: 0.498 | Gate: 0.354
+
+🏁 EXIT-AUDIT: TAO | ❌ LOSS
+   Ursache:   👻 Ghost-Spike
+   PnL:       $-0.22 (-0.30%) | Balance: $98.53
+   Haltezeit: 327621ms
+   📊 PHYSIK-VERGLEICH (Entry → Exit):
+      MRP:     +0.100 → -0.007  -0.107
+      Entropy:  0.498 →  0.465  -0.033
+      Harmony:  0.804 →  0.567  -0.237
+      Ghost:    0.066 →  0.404  +0.338
+      Spread-Eff: 0.0002 → 0.0001
+      OI-Vel:  -0.100 → +0.007
+      Funding: +0.0000 → +0.0000
+      Kyb:      0.482 →  0.340
+      LiqEcho:  1.000 →  1.000
+      Velocity:+0.000 → +0.000
+
+🌱 ENTRY: BCH | Dir: SHORT | Lev: 2.1x | Ent: 0.531 | Gate: 0.456
+
+🏁 EXIT-AUDIT: BCH | ❌ LOSS
+   Ursache:   👻 Ghost-Spike
+   PnL:       $-0.45 (-0.60%) | Balance: $98.08
+   Haltezeit: 292207ms
+   📊 PHYSIK-VERGLEICH (Entry → Exit):
+      MRP:     +0.100 → +0.056  -0.044
+      Entropy:  0.531 →  0.609  +0.079
+      Harmony:  0.847 →  0.318  -0.529
+      Ghost:    0.004 →  0.760  +0.756
+      Spread-Eff: 0.0002 → 0.0003
+      OI-Vel:  +0.100 → +0.056
+      Funding: +0.0000 → +0.0000
+      Kyb:      0.508 →  0.191
+      LiqEcho:  0.309 →  1.000
+      Velocity:-0.000 → +0.000
+
+🌱 ENTRY: BCH | Dir: SHORT | Lev: 2.1x | Ent: 0.544 | Gate: 0.358
+
+🏁 EXIT-AUDIT: BCH | ❌ LOSS
+   Ursache:   👻 Ghost-Spike
+   PnL:       $-0.40 (-0.53%) | Balance: $97.68
+   Haltezeit: 292207ms
+   📊 PHYSIK-VERGLEICH (Entry → Exit):
+      MRP:     +0.100 → +0.100  +0.000
+      Entropy:  0.544 →  0.531  -0.013
+      Harmony:  0.783 →  0.357  -0.426
+      Ghost:    0.096 →  0.704  +0.608
+      Spread-Eff: 0.0002 → 0.0002
+      OI-Vel:  +0.100 → -0.100
+      Funding: +0.0000 → +0.0000
+      Kyb:      0.470 →  0.214
+      LiqEcho:  1.000 →  1.000
+      Velocity:-0.000 → +0.000
+
+🌱 ENTRY: BCH | Dir: SHORT | Lev: 2.1x | Ent: 0.492 | Gate: 0.369
+
+🏁 EXIT-AUDIT: BCH | ❌ LOSS
+   Ursache:   👻 Ghost-Spike
+   PnL:       $-0.34 (-0.45%) | Balance: $97.34
+   Haltezeit: 292207ms
+   📊 PHYSIK-VERGLEICH (Entry → Exit):
+      MRP:     +0.095 → -0.100  -0.195
+      Entropy:  0.492 →  0.570  +0.078
+      Harmony:  0.789 →  0.460  -0.329
+      Ghost:    0.087 →  0.557  +0.470
+      Spread-Eff: 0.0002 → 0.0003
+      OI-Vel:  +0.095 → +0.100
+      Funding: +0.0000 → +0.0000
+      Kyb:      0.474 →  0.276
+      LiqEcho:  1.000 →  1.000
+      Velocity:-0.000 → +0.000
+
+🌱 ENTRY: BCH | Dir: SHORT | Lev: 2.1x | Ent: 0.557 | Gate: 0.356
+
+🏁 EXIT-AUDIT: BCH | ❌ LOSS
+   Ursache:   👻 Ghost-Spike
+   PnL:       $-0.31 (-0.42%) | Balance: $97.03
+   Haltezeit: 292207ms
+   📊 PHYSIK-VERGLEICH (Entry → Exit):
+      MRP:     +0.100 → +0.100  +0.000
+      Entropy:  0.557 →  0.531  -0.026
+      Harmony:  0.781 →  0.460  -0.322
+      Ghost:    0.098 →  0.558  +0.460
+      Spread-Eff: 0.0003 → 0.0002
+      OI-Vel:  +0.100 → -0.100
+      Funding: +0.0000 → +0.0000
+      Kyb:      0.469 →  0.276
+      LiqEcho:  1.000 →  1.000
+      Velocity:-0.000 → +0.000
+
+🌱 ENTRY: BCH | Dir: SHORT | Lev: 2.1x | Ent: 0.439 | Gate: 0.370
+
+🏁 EXIT-AUDIT: BCH | ❌ LOSS
+   Ursache:   👻 Ghost-Spike
+   PnL:       $-0.34 (-0.45%) | Balance: $96.70
+   Haltezeit: 292207ms
+   📊 PHYSIK-VERGLEICH (Entry → Exit):
+      MRP:     -0.073 → -0.100  -0.027
+      Entropy:  0.439 →  0.478  +0.039
+      Harmony:  0.813 →  0.412  -0.401
+      Ghost:    0.053 →  0.625  +0.572
+      Spread-Eff: 0.0001 → 0.0001
+      OI-Vel:  -0.073 → -0.100
+      Funding: +0.0000 → +0.0000
+      Kyb:      0.488 →  0.247
+      LiqEcho:  1.000 →  1.000
+      Velocity:-0.000 → -0.000
+
+🌱 ENTRY: ZEC | Dir: SHORT | Lev: 2.1x | Ent: 0.508 | Gate: 0.369
+
+🏁 EXIT-AUDIT: ZEC | ❌ LOSS
+   Ursache:   👻 Ghost-Spike
+   PnL:       $-0.27 (-0.35%) | Balance: $96.43
+   Haltezeit: 245676ms
+   📊 PHYSIK-VERGLEICH (Entry → Exit):
+      MRP:     +0.100 → +0.100  +0.000
+      Entropy:  0.508 →  0.535  +0.027
+      Harmony:  0.843 →  0.545  -0.298
+      Ghost:    0.010 →  0.435  +0.425
+      Spread-Eff: 0.0002 → 0.0002
+      OI-Vel:  -0.100 → -0.100
+      Funding: +0.0000 → +0.0000
+      Kyb:      0.506 →  0.327
+      LiqEcho:  1.000 →  1.000
+      Velocity:+0.000 → +0.000
+
+🌱 ENTRY: ZEC | Dir: SHORT | Lev: 2.1x | Ent: 0.563 | Gate: 0.361
+
+🏁 EXIT-AUDIT: ZEC | ❌ LOSS
+   Ursache:   💔 Harmony-Collapse
+   PnL:       $-0.40 (-0.52%) | Balance: $96.03
+   Haltezeit: 245676ms
+   📊 PHYSIK-VERGLEICH (Entry → Exit):
+      MRP:     -0.100 → +0.100  +0.200
+      Entropy:  0.563 →  0.536  -0.027
+      Harmony:  0.846 →  0.264  -0.581
+      Ghost:    0.006 →  0.837  +0.831
+      Spread-Eff: 0.0003 → 0.0002
+      OI-Vel:  -0.100 → +0.100
+      Funding: +0.0000 → +0.0000
+      Kyb:      0.507 →  0.158
+      LiqEcho:  1.000 →  1.000
+      Velocity:-0.000 → -0.001
+
+🌱 ENTRY: ZEC | Dir: SHORT | Lev: 2.1x | Ent: 0.427 | Gate: 0.372
+
+🏁 EXIT-AUDIT: ZEC | ❌ LOSS
+   Ursache:   👻 Ghost-Spike
+   PnL:       $-0.23 (-0.29%) | Balance: $95.80
+   Haltezeit: 245676ms
+   📊 PHYSIK-VERGLEICH (Entry → Exit):
+      MRP:     +0.100 → +0.100  +0.000
+      Entropy:  0.427 →  0.508  +0.081
+      Harmony:  0.821 →  0.553  -0.268
+      Ghost:    0.041 →  0.424  +0.383
+      Spread-Eff: 0.0000 → 0.0002
+      OI-Vel:  -0.100 → -0.100
+      Funding: +0.0000 → +0.0000
+      Kyb:      0.493 →  0.332
+      LiqEcho:  1.000 →  1.000
+      Velocity:+0.000 → +0.000
+
+🌱 ENTRY: ZEC | Dir: SHORT | Lev: 2.1x | Ent: 0.562 | Gate: 0.351
+
+🏁 EXIT-AUDIT: ZEC | ❌ LOSS
+   Ursache:   👻 Ghost-Spike
+   PnL:       $-0.45 (-0.59%) | Balance: $95.35
+   Haltezeit: 245676ms
+   📊 PHYSIK-VERGLEICH (Entry → Exit):
+      MRP:     -0.100 → -0.100  +0.000
+      Entropy:  0.562 →  0.671  +0.108
+      Harmony:  0.822 →  0.316  -0.505
+      Ghost:    0.041 →  0.763  +0.722
+      Spread-Eff: 0.0003 → 0.0005
+      OI-Vel:  -0.100 → -0.100
+      Funding: +0.0000 → +0.0000
+      Kyb:      0.493 →  0.190
+      LiqEcho:  1.000 →  1.000
+      Velocity:-0.000 → -0.000
+
+🌱 ENTRY: ZEC | Dir: SHORT | Lev: 2.1x | Ent: 0.427 | Gate: 0.379
+
+🏁 EXIT-AUDIT: ZEC | ❌ LOSS
+   Ursache:   👻 Ghost-Spike
+   PnL:       $-0.29 (-0.38%) | Balance: $95.05
+   Haltezeit: 245676ms
+   📊 PHYSIK-VERGLEICH (Entry → Exit):
+      MRP:     +0.100 → -0.100  -0.200
+      Entropy:  0.427 →  0.644  +0.217
+      Harmony:  0.838 →  0.446  -0.393
+      Ghost:    0.017 →  0.577  +0.561
+      Spread-Eff: 0.0000 → 0.0004
+      OI-Vel:  -0.100 → -0.100
+      Funding: +0.0000 → +0.0000
+      Kyb:      0.503 →  0.268
+      LiqEcho:  1.000 →  1.000
+      Velocity:+0.000 → -0.000
+
+🌱 ENTRY: AAVE | Dir: SHORT | Lev: 2.1x | Ent: 0.557 | Gate: 0.355
+
+🏁 EXIT-AUDIT: AAVE | ❌ LOSS
+   Ursache:   👻 Ghost-Spike
+   PnL:       $-0.37 (-0.60%) | Balance: $94.68
+   Haltezeit: 427158ms
+   📊 PHYSIK-VERGLEICH (Entry → Exit):
+      MRP:     +0.100 → +0.100  +0.000
+      Entropy:  0.557 →  0.452  -0.105
+      Harmony:  0.829 →  0.347  -0.482
+      Ghost:    0.030 →  0.718  +0.688
+      Spread-Eff: 0.0003 → 0.0001
+      OI-Vel:  -0.100 → +0.100
+      Funding: +0.0000 → +0.0000
+      Kyb:      0.497 →  0.208
+      LiqEcho:  1.000 →  1.000
+      Velocity:+0.000 → -0.000
+
+🌱 ENTRY: AAVE | Dir: SHORT | Lev: 2.1x | Ent: 0.505 | Gate: 0.361
+
+🏁 EXIT-AUDIT: AAVE | ❌ LOSS
+   Ursache:   👻 Ghost-Spike
+   PnL:       $-0.10 (-0.16%) | Balance: $94.58
+   Haltezeit: 427158ms
+   📊 PHYSIK-VERGLEICH (Entry → Exit):
+      MRP:     +0.100 → -0.100  -0.200
+      Entropy:  0.505 →  0.662  +0.157
+      Harmony:  0.823 →  0.490  -0.333
+      Ghost:    0.038 →  0.514  +0.476
+      Spread-Eff: 0.0002 → 0.0004
+      OI-Vel:  -0.100 → -0.100
+      Funding: +0.0000 → +0.0000
+      Kyb:      0.494 →  0.294
+      LiqEcho:  1.000 →  1.000
+      Velocity:+0.000 → -0.000
+
+🌱 ENTRY: AAVE | Dir: SHORT | Lev: 2.1x | Ent: 0.609 | Gate: 0.354
+
+🏁 EXIT-AUDIT: AAVE | ❌ LOSS
+   Ursache:   👻 Ghost-Spike
+   PnL:       $-0.26 (-0.42%) | Balance: $94.32
+   Haltezeit: 427158ms
+   📊 PHYSIK-VERGLEICH (Entry → Exit):
+      MRP:     +0.100 → +0.100  +0.000
+      Entropy:  0.609 →  0.557  -0.052
+      Harmony:  0.846 →  0.453  -0.393
+      Ghost:    0.005 →  0.567  +0.562
+      Spread-Eff: 0.0003 → 0.0003
+      OI-Vel:  -0.100 → -0.100
+      Funding: +0.0000 → +0.0000
+      Kyb:      0.508 →  0.272
+      LiqEcho:  1.000 →  1.000
+      Velocity:+0.000 → +0.000
+
+🌱 ENTRY: AAVE | Dir: SHORT | Lev: 2.1x | Ent: 0.505 | Gate: 0.359
+
+🏁 EXIT-AUDIT: AAVE | ❌ LOSS
+   Ursache:   👻 Ghost-Spike
+   PnL:       $-0.06 (-0.09%) | Balance: $94.26
+   Haltezeit: 427158ms
+   📊 PHYSIK-VERGLEICH (Entry → Exit):
+      MRP:     +0.100 → +0.100  +0.000
+      Entropy:  0.505 →  0.452  -0.052
+      Harmony:  0.818 →  0.452  -0.366
+      Ghost:    0.046 →  0.569  +0.523
+      Spread-Eff: 0.0002 → 0.0001
+      OI-Vel:  -0.100 → +0.100
+      Funding: +0.0000 → +0.0000
+      Kyb:      0.491 →  0.271
+      LiqEcho:  1.000 →  1.000
+      Velocity:+0.000 → -0.000
+
+🌱 ENTRY: AAVE | Dir: SHORT | Lev: 2.1x | Ent: 0.505 | Gate: 0.364
+
+🏁 EXIT-AUDIT: AAVE | ❌ LOSS
+   Ursache:   👻 Ghost-Spike
+   PnL:       $-0.05 (-0.09%) | Balance: $94.21
+   Haltezeit: 427158ms
+   📊 PHYSIK-VERGLEICH (Entry → Exit):
+      MRP:     -0.100 → +0.100  +0.200
+      Entropy:  0.505 →  0.558  +0.053
+      Harmony:  0.830 →  0.544  -0.287
+      Ghost:    0.028 →  0.438  +0.410
+      Spread-Eff: 0.0002 → 0.0003
+      OI-Vel:  -0.100 → +0.100
+      Funding: +0.0000 → +0.0000
+      Kyb:      0.498 →  0.326
+      LiqEcho:  1.000 →  1.000
+      Velocity:-0.000 → -0.000
+
+🌱 ENTRY: ETH | Dir: SHORT | Lev: 2.1x | Ent: 0.430 | Gate: 0.367
+
+🏁 EXIT-AUDIT: ETH | ❌ LOSS
+   Ursache:   👻 Ghost-Spike
+   PnL:       $-0.38 (-0.41%) | Balance: $93.82
+   Haltezeit: 16827ms
+   📊 PHYSIK-VERGLEICH (Entry → Exit):
+      MRP:     -0.100 → -0.100  +0.000
+      Entropy:  0.430 →  0.430  -0.000
+      Harmony:  0.810 →  0.476  -0.334
+      Ghost:    0.057 →  0.535  +0.477
+      Spread-Eff: 0.0001 → 0.0001
+      OI-Vel:  -0.100 → +0.100
+      Funding: +0.0000 → +0.0000
+      Kyb:      0.486 →  0.285
+      LiqEcho:  1.000 →  1.000
+      Velocity:-0.000 → +0.000
+
+🌱 ENTRY: ETH | Dir: SHORT | Lev: 2.1x | Ent: 0.430 | Gate: 0.382
+
+🏁 EXIT-AUDIT: ETH | ❌ LOSS
+   Ursache:   💔 Harmony-Collapse
+   PnL:       $-0.49 (-0.53%) | Balance: $93.33
+   Haltezeit: 16827ms
+   📊 PHYSIK-VERGLEICH (Entry → Exit):
+      MRP:     -0.100 → -0.100  +0.000
+      Entropy:  0.430 →  0.430  +0.000
+      Harmony:  0.845 →  0.186  -0.659
+      Ghost:    0.007 →  0.949  +0.942
+      Spread-Eff: 0.0001 → 0.0001
+      OI-Vel:  -0.100 → -0.100
+      Funding: +0.0000 → +0.0000
+      Kyb:      0.507 →  0.112
+      LiqEcho:  1.000 →  1.000
+      Velocity:-0.000 → -0.000
+
+🌱 ENTRY: ETH | Dir: SHORT | Lev: 2.1x | Ent: 0.430 | Gate: 0.363
+
+🏁 EXIT-AUDIT: ETH | ❌ LOSS
+   Ursache:   👻 Ghost-Spike
+   PnL:       $-0.49 (-0.53%) | Balance: $92.84
+   Haltezeit: 16827ms
+   📊 PHYSIK-VERGLEICH (Entry → Exit):
+      MRP:     -0.100 → +0.100  +0.200
+      Entropy:  0.430 →  0.430  +0.000
+      Harmony:  0.800 →  0.313  -0.487
+      Ghost:    0.071 →  0.767  +0.696
+      Spread-Eff: 0.0001 → 0.0001
+      OI-Vel:  -0.100 → +0.100
+      Funding: +0.0000 → +0.0000
+      Kyb:      0.480 →  0.188
+      LiqEcho:  1.000 →  1.000
+      Velocity:-0.000 → +0.000
+
+🌱 ENTRY: ETH | Dir: SHORT | Lev: 2.1x | Ent: 0.430 | Gate: 0.367
+
+🏁 EXIT-AUDIT: ETH | ❌ LOSS
+   Ursache:   👻 Ghost-Spike
+   PnL:       $-0.35 (-0.38%) | Balance: $92.50
+   Haltezeit: 16827ms
+   📊 PHYSIK-VERGLEICH (Entry → Exit):
+      MRP:     +0.100 → -0.100  -0.200
+      Entropy:  0.430 →  0.430  +0.000
+      Harmony:  0.808 →  0.477  -0.331
+      Ghost:    0.059 →  0.532  +0.473
+      Spread-Eff: 0.0001 → 0.0001
+      OI-Vel:  -0.100 → +0.100
+      Funding: +0.0000 → +0.0000
+      Kyb:      0.485 →  0.286
+      LiqEcho:  1.000 →  1.000
+      Velocity:+0.000 → +0.000
+
+🌱 ENTRY: ETH | Dir: SHORT | Lev: 2.1x | Ent: 0.430 | Gate: 0.363
+
+🏁 EXIT-AUDIT: ETH | ❌ LOSS
+   Ursache:   👻 Ghost-Spike
+   PnL:       $-0.43 (-0.47%) | Balance: $92.07
+   Haltezeit: 16827ms
+   📊 PHYSIK-VERGLEICH (Entry → Exit):
+      MRP:     +0.100 → +0.100  +0.000
+      Entropy:  0.430 →  0.430  -0.000
+      Harmony:  0.799 →  0.422  -0.378
+      Ghost:    0.072 →  0.612  +0.540
+      Spread-Eff: 0.0001 → 0.0001
+      OI-Vel:  -0.100 → -0.100
+      Funding: +0.0000 → +0.0000
+      Kyb:      0.480 →  0.253
+      LiqEcho:  1.000 →  1.000
+      Velocity:+0.000 → +0.000
+
+=======================================================
+🏆 FINAL DEEP FUSION RESULT: $92.07 (Net: $-7.93)
+📊 W/L: 0/25 | Rejects: 115784
+⏱️ Runtime: 288.27s
+=======================================================

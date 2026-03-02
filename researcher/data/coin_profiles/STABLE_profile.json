@@ -1,0 +1,127 @@
+{
+  "symbol": "STABLE",
+  "exchange": "Hyperliquid",
+  "instrument_type": "Perp",
+  "precision": {
+    "price_decimals": 6,
+    "size_decimals": 0,
+    "min_tick": 1e-6,
+    "min_size": 1.0
+  },
+  "liquidity_profile": {
+    "avg_spread_pct": 0.04150267013800425,
+    "spread_volatility": 0.0001,
+    "orderbook_elasticity": 0.8,
+    "slippage_per_10k_usd": 0.000011226745653173382,
+    "stop_run_susceptibility": 0.0175
+  },
+  "movement_profile": {
+    "optimal_raster": 0.0001,
+    "median_impulse_size": 0.0005,
+    "impulse_frequency": 0.06390328151986183,
+    "mean_reversion_strength": 0.38144329896907214,
+    "reversion_delay_ms": 49254
+  },
+  "volatility_profile": {
+    "realized_vol_1s": 0.6777339997197,
+    "realized_vol_10s": 2.141639439114252,
+    "volatility_of_volatility": 0.1,
+    "volatility_regime_flip_rate": 0.05
+  },
+  "orderflow_profile": {
+    "imbalance_persistence": 0.6,
+    "absorption_efficiency": 0.7,
+    "micro_price_lead": 0.5,
+    "aggressive_fill_ratio": 0.3,
+    "measured_fill_rate": 0.0
+  },
+  "entropy_profile": {
+    "entropy_mean": 0.2792417647807351,
+    "entropy_std": 0.1,
+    "entropy_spike_frequency": 0.01,
+    "entropy_max_safe": 2.0
+  },
+  "time_profile": {
+    "sampling_frequency_ms": 24627,
+    "median_trade_duration_sec": 30,
+    "max_edge_duration_sec": 120,
+    "momentum_half_life_sec": 15
+  },
+  "regime_profile": {
+    "oscillatory_probability": 0.9996460846171776,
+    "trending_probability": 0.00035391538282236734,
+    "fragmented_probability": 0.1,
+    "regime_transition_frequency": 0.01,
+    "transition_matrix": {}
+  },
+  "risk_dynamics": {
+    "edge_failure_speed": 0.8,
+    "typical_adverse_excursion": 0.001,
+    "hard_stop_pct": 0.005,
+    "circuit_breaker_active": false
+  },
+  "strategy_bias": {
+    "z_nrg_bias": 0.0,
+    "long_preference": 0.5,
+    "short_preference": 0.6
+  },
+  "allocation": {
+    "capital_weight": 0.006611330743998251,
+    "max_concurrent_positions": 3,
+    "expected_fill_rate": 0.03195164075993091
+  },
+  "meta": {
+    "research_version": "3.0.8-Border-Control",
+    "last_updated": 1772393877552,
+    "confidence_score": 1.0
+  },
+  "cost_profile": {
+    "maker_fee_bps": -0.2,
+    "taker_fee_bps": 2.5,
+    "funding_rate_avg": -0.0001009536,
+    "funding_rate_volatility": 0.0001,
+    "min_profitable_move_bps": 3.0,
+    "slippage_estimate_1k": 1.1226745653173384e-6,
+    "slippage_estimate_10k": 0.000011226745653173382
+  },
+  "exit_profile": {
+    "time_stop_sec": 120,
+    "vol_decay_threshold": 0.7,
+    "spread_widen_threshold": 3.0,
+    "micro_reversion_zscore": 0.6,
+    "impulse_magnitude_exit": 0.002,
+    "typical_holding_time_ms": 1231358
+  },
+  "microstructure_features": {
+    "avg_tick_gap_ms": 24627.17699115044,
+    "quantum_step_prob": 0.06390328151986183,
+    "side_bias": -0.1667206583198833,
+    "avg_trade_size_usd": 972.1946032260536,
+    "whale_execution_style": 0.501215355412444,
+    "stationary_score": 0.9996460846171776,
+    "mean_reversion_pressure": 0.38144329896907214,
+    "battle_zone_density_l1_20": 4969.791155655001,
+    "effective_depth_limit": 3,
+    "ghost_liquidity_ratio": 0.0175,
+    "micro_price_bias": -0.08336032915994165,
+    "avg_funding_rate": -0.0001009536,
+    "funding_skew": 0.017356617104498546,
+    "oi_velocity": -3.7376919105547544e-6,
+    "market_gravity_score": 0.9997676309710558,
+    "realized_vol_ticks": 0.6777339997197,
+    "entropy_z": 0.2792417647807351,
+    "vola_relative": 0.6777339997197,
+    "regime_stability": 99.96460846171776,
+    "order_flow_imbalance_avg": -0.0654900672605969,
+    "order_flow_imbalance_std": 0.05,
+    "absorption_efficiency": 0.7,
+    "vpin": 0.5807521176493442,
+    "mlofi": -0.0654900672605969,
+    "price_impact_kyle": 1.1226745653173383e-9,
+    "jump_intensity": 0.06390328151986183,
+    "inventory_risk_score": 58.07521176493442,
+    "mee_score": 0.6611330743998252,
+    "mee_score_normalized": 0.006611330743998251,
+    "vpin_bucket_size_ms": 24627
+  }
+}

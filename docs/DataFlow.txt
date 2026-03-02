@@ -1,0 +1,30 @@
+WebSocket-Streams
+├── Trade-Stream (side, price, size, timestamp)
+│   ├── → avg_tick_gap_ms
+│   ├── → quantum_step_prob
+│   ├── → side_bias
+│   ├── → avg_trade_size_usd
+│   └── → whale_execution_style
+│
+├── L2Book-Stream (b1-b20 px/sz, a1-a20 px/sz, timestamp)
+│   ├── → stationary_score
+│   ├── → mean_reversion_pressure
+│   ├── → battle_zone_density_l1_20
+│   ├── → usd_to_quantum_impact
+│   ├── → effective_depth_limit
+│   └── → ghost_liquidity_ratio
+│
+├── Context-Stream (funding, open_interest, oracle_px, timestamp)
+│   ├── → avg_funding_rate
+│   ├── → funding_skew
+│   ├── → oi_velocity
+│   └── → market_gravity_score
+│
+└── Alle Streams kombiniert
+    ├── → entropy_z
+    ├── → vola_relative
+    ├── → tau_decay_ms
+    ├── → vol_threshold_exit
+    ├── → z_score_reversion_target
+    ├── → max_spread_mult
+    └── → mee_score (composite)

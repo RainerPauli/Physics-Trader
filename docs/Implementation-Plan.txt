@@ -1,0 +1,174 @@
+✅ order_flow_imbalance (f64, -1.0 bis 1.0)
+✅ micro_price (f64)
+✅ spread_bps (f64)
+✅ realized_vol_ticks (f64)
+✅ impulse_detected (bool)
+✅ regime_confidence (f64, 0.0-1.0)
+✅ expected_profit_bps (f64, nach Fees/Slippage)
+✅ exit_reason (enum: time_stop/vol_decay/spread_widen/profit_target/loss_limit)
+2. Analyse der coin_profiles.json: Parametrisierungs-Tauglichkeit
+2.1 Stärken der aktuellen Struktur
+Die coin_profiles.json ist hervorragend konzipiert für die individuelle Asset-Parametrisierung:
+json
+12345678
+// Beispiel: Bewegungs-Profil – direkt nutzbar für Oscillation Capture
+"movement_profile": {
+  "optimal_raster": 1e-6,           // ✅ Tick-Größe für Entry-Trigger
+  "median_impulse_size": 2.5e-6,    // ✅ Erwartete Impuls-Amplitude
+  "impulse_frequency": 0.08,        // ✅ Wie oft Impulse auftreten
+  "mean_reversion_strength": 0.42,  // ✅ Stärke der Rückkehr zum Mittelwert
+  "reversion_delay_ms": 350         // ✅ Typische Zeit bis Reversion
+}
+Besonders wertvoll:
+liquidity_profile.slippage_per_10k_usd: Ermöglicht realistische Positionsgrößen-Kalkulation
+volatility_profile.volatility_regime_flip_rate: Wichtig für adaptive Fenster-Größen
+entropy_profile.entropy_max_safe: Kill-Switch-Schwellenwert für "False Stillness"
+time_profile.median_trade_duration_sec: Basis für Time-Stop-Kalibrierung
+allocation.capital_weight & max_concurrent_positions: Direkte Integration ins Risk-Management
+2.2 Fehlende Felder für vollständige Strategie-Parametrisierung
+Trotz der guten Basis fehlen folgende Parameter für eine produktionstaugliche Implementierung:
+A. Kosten-spezifische Parameter (kritisch für Micro-Coins)
+
+"cost_profile": {
+  "maker_fee_bps": 5.0,              // Aktuell nicht enthalten – aber essenziell für Break-Even
+  "taker_fee_bps": 5.0,
+  "funding_rate_volatility": 0.02,   // Für Perpetuals: Erwartete Funding-Kosten-Variation
+  "min_profitable_move_bps": 12.0    // Berechnet aus Fees + Slippage + Safety-Margin
+}
+B. Exit-spezifische Parameter (kritisch für "Exit-First"-Ansatz)
+
+"exit_profile": {
+  "time_stop_default_sec": 45,       // Fallback, wenn kein Vol-Decay eintritt
+  "vol_decay_threshold_factor": 0.6, // Volatilität muss auf 60% des Entry-Levels fallen
+  "spread_widen_exit_factor": 2.5,   // Exit, wenn Spread 2.5x des Entry-Spreads
+  "micro_reversion_zscore": 0.5      // Z-Score-Schwelle für Mean-Reversion-Exit
+}
+C. Signal-Kalibrierung (für adaptive Strategien)
+
+"signal_calibration": {
+  "zscore_window_ticks": 100,        // Fenster für z-Score-Berechnung
+  "volatility_lookback_ticks": 50,   // Fenster für Realized-Vol
+  "imbalance_threshold": 0.3,        // Ab wann Order-Flow-Imbalance als Signal gilt
+  "entropy_spike_multiplier": 1.5    // Faktor für Entropy-Spike-Erkennung
+}
+D. Hardware-Anpassung (für Ihre 16 GB RAM / 850 Mbps)
+
+"resource_profile": {
+  "max_ticks_in_memory": 50000,      // Begrenzung für Circular Buffer (RAM-Schutz)
+  "websocket_buffer_size": 1000,     // Puffer für Netzwerk-Spikes (850 Mbps nutzen)
+  "calculation_interval_ms": 15      // Wie oft Signale neu berechnet werden (CPU-Schonung)
+}
+2.3 Bewertung der Suffizienz
+Profil-Kategorie
+Aktuell enthalten
+Ausreichend für Strategie?
+Empfehlung
+precision
+✅ Vollständig
+✅ Ja
+Keine Änderung
+liquidity_profile
+✅ Gut
+⚠️ Fast – Fees fehlen
+cost_profile hinzufügen
+movement_profile
+✅ Sehr gut
+✅ Ja
+Optional: impulse_direction_bias
+volatility_profile
+✅ Gut
+⚠️ Fast – Tick-Level fehlt
+realized_vol_ticks ergänzen
+orderflow_profile
+⚠️ Basis
+❌ Nein – zu abstrakt
+Konkrete Schwellenwerte hinzufügen
+entropy_profile
+✅ Gut
+✅ Ja
+Keine Änderung
+time_profile
+✅ Sehr gut
+✅ Ja
+Keine Änderung
+regime_profile
+✅ Basis
+⚠️ Fast – Transition-Details fehlen
+regime_transition_signals ergänzen
+risk_dynamics
+✅ Gut
+✅ Ja
+Keine Änderung
+strategy_bias
+⚠️ Minimal
+❌ Nein – zu generisch
+Durch signal_calibration ersetzen
+allocation
+✅ Gut
+✅ Ja
+Keine Änderung
+meta
+✅ Gut
+✅ Ja
+Keine Änderung
+Gesamtbewertung: Die coin_profiles.json deckt ~75% der benötigten Parametrisierung ab. Mit den oben genannten Ergänzungen wäre sie produktionstauglich für die Rust-Implementierung.
+3. Konkrete Handlungsempfehlungen
+3.1 Sofortmaßnahmen (Priorität: Hoch)
+CSV bereinigen:
+
+// Beispiel: Signal-Struktur in Rust (vereinfacht)
+struct TickSignal {
+    timestamp: u64,
+    symbol: String,
+    micro_price: f64,
+    spread_bps: f64,
+    order_flow_imbalance: f64,  // -1.0 (sell pressure) bis 1.0 (buy pressure)
+    realized_vol_ticks: f64,
+    regime: RegimeType,         // enum: Oscillatory | Trending | Fragmented
+    regime_confidence: f64,     // 0.0-1.0
+
+JSON erweitern:
+
+// In coin_profiles.json hinzufügen:
+"cost_profile": {
+  "maker_fee_bps": 5.0,
+  "taker_fee_bps": 5.0,
+  "min_profitable_move_bps": 12.0
+},
+"exit_profile": {
+  "time_stop_default_sec": 45,
+  "vol_decay_threshold_factor": 0.6,
+  "spread_widen_exit_factor": 2.5
+
+Fehlende Metriken in Rust implementieren:
+
+// Beispiel: Micro-Price Berechnung (tick-basiert)
+fn calculate_micro_price(bid: f64, ask: f64, bid_vol: f64, ask_vol: f64) -> f64 {
+    (bid * ask_vol + ask * bid_vol) / (bid_vol + ask_vol)
+}
+
+// Beispiel: Order-Flow-Imbalance aus WebSocket-Updates
+fn calculate_ofi(orderbook_updates: &[OrderBookUpdate]) -> f64 {
+    let buy_pressure: f64 = orderbook_updates.iter()
+        .filter(|u| u.side == Side::Buy && u.is_aggressive)
+        .map(|u| u.size)
+
+3.2 Mittelfristige Optimierungen (Priorität: Mittel)
+Adaptive Fenster-Größen implementieren:
+Nutzen Sie volatility_profile.volatility_regime_flip_rate aus der JSON, um die Fenster-Größe für z-Score und Volatilitäts-Berechnung dynamisch anzupassen.
+Bei hoher Flip-Rate: kürzere Fenster (schnellere Reaktion).
+Bei niedriger Flip-Rate: längere Fenster (weniger Rauschen).
+Hardware-Optimierung für 16 GB RAM:
+Implementieren Sie einen Circular Buffer für Tick-Daten mit fester Größe (resource_profile.max_ticks_in_memory).
+Verwenden Sie VecDeque in Rust für effiziente FIFO-Operationen.
+Vermeiden Sie das Speichern historischer Amplituden – berechnen Sie sie on-the-fly aus dem Buffer.
+Netzwerk-Optimierung für 850 Mbps:
+Nutzen Sie die hohe Bandbreite für Level-2-Orderbook-Streaming (nicht nur Trades).
+Implementieren Sie ein Delta-Compression-Protokoll: Nur Änderungen am Orderbook senden, nicht den gesamten Snapshot.
+Puffern Sie eingehende Daten in einem tokio::sync::mpsc Channel, um Burst-Verkehr zu glätten.
+3.3 Validierungs-Checkliste vor Live-Deployment
+Break-Even-Analyse: min_profitable_move_bps > (maker_fee_bps * 2 + slippage_estimate) für jedes Asset
+Exit-Logik testet alle 4 Mechanismen: Time-Stop, Vol-Decay, Spread-Widen, Micro-Reversion
+Regime-Klassifikator hat < 200 ms Latenz von Tick-Empfang bis Signal-Output
+Circular Buffer überschreibt alte Daten korrekt (kein RAM-Leak bei 16 GB Limit)
+Kill-Switch aktiviert bei entropy > entropy_max_safe ODER spread_bps > spread_widen_exit_factor * entry_spread

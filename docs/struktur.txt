@@ -1,0 +1,41 @@
+PS E:\physics-trader\researcher> tree /f /a
+Auflistung der Ordnerpfade für Volume E
+Volumeseriennummer : 6834-50D7
+E:.
+|   Cargo.lock
+|   Cargo.toml
+|
++---data
+|   |   allianz_research_v2.db
+|   |   context_raw.csv
+|   |   FARTCOIN_profile.json
+|   |   l2_book_deep.csv
+|   |   PUMP_profile.json
+|   |   trades_raw.csv
+|   |   XPL_profile.json
+|   |
+|   +---coin_profiles
+|   |       FARTCOIN_profile.json
+|   |       PUMP_profile.json
+|   |       XPL_profile.json
+|   |
+|   \---raw_ticks
+\---src
+    |   discovery.rs
+    |   lib.rs
+    |   main.rs
+    |   profile_builder.rs
+    |   timestamp.rs
+    |   types.rs
+    |   ws_asset_ctx.rs
+    |   ws_l2book.rs
+    |   ws_trades.rs
+    |
+    \---analyzers
+            book_integrity.rs
+            ctx_analyzer.rs
+            exit_analyzer.rs
+            l2book_analyzer.rs
+            quantum_heatmap.rs
+            regime_analyzer.rs
+            trades_analyzer.rs

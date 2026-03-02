@@ -1,0 +1,127 @@
+{
+  "symbol": "SOL",
+  "exchange": "Hyperliquid",
+  "instrument_type": "Perp",
+  "precision": {
+    "price_decimals": 6,
+    "size_decimals": 0,
+    "min_tick": 1e-6,
+    "min_size": 1.0
+  },
+  "liquidity_profile": {
+    "avg_spread_pct": 0.0012082691743818584,
+    "spread_volatility": 0.0001,
+    "orderbook_elasticity": 0.8,
+    "slippage_per_10k_usd": 0.000033814843996476676,
+    "stop_run_susceptibility": 0.046
+  },
+  "movement_profile": {
+    "optimal_raster": 0.0001,
+    "median_impulse_size": 0.0005,
+    "impulse_frequency": 0.0,
+    "mean_reversion_strength": 0.2615927419354839,
+    "reversion_delay_ms": 1150
+  },
+  "volatility_profile": {
+    "realized_vol_1s": 0.6069424824851808,
+    "realized_vol_10s": 1.9179382446531714,
+    "volatility_of_volatility": 0.1,
+    "volatility_regime_flip_rate": 0.05
+  },
+  "orderflow_profile": {
+    "imbalance_persistence": 0.6,
+    "absorption_efficiency": 0.7,
+    "micro_price_lead": 0.5,
+    "aggressive_fill_ratio": 0.3,
+    "measured_fill_rate": 0.0
+  },
+  "entropy_profile": {
+    "entropy_mean": 0.2500740556024311,
+    "entropy_std": 0.1,
+    "entropy_spike_frequency": 0.01,
+    "entropy_max_safe": 2.0
+  },
+  "time_profile": {
+    "sampling_frequency_ms": 575,
+    "median_trade_duration_sec": 30,
+    "max_edge_duration_sec": 120,
+    "momentum_half_life_sec": 15
+  },
+  "regime_profile": {
+    "oscillatory_probability": 0.9999663143329863,
+    "trending_probability": 0.00003368566701367204,
+    "fragmented_probability": 0.1,
+    "regime_transition_frequency": 0.01,
+    "transition_matrix": {}
+  },
+  "risk_dynamics": {
+    "edge_failure_speed": 0.8,
+    "typical_adverse_excursion": 0.001,
+    "hard_stop_pct": 0.005,
+    "circuit_breaker_active": false
+  },
+  "strategy_bias": {
+    "z_nrg_bias": 0.0,
+    "long_preference": 0.5,
+    "short_preference": 0.6
+  },
+  "allocation": {
+    "capital_weight": 0.9767370286302439,
+    "max_concurrent_positions": 3,
+    "expected_fill_rate": 0.0
+  },
+  "meta": {
+    "research_version": "3.0.8-Border-Control",
+    "last_updated": 1772393903869,
+    "confidence_score": 1.0
+  },
+  "cost_profile": {
+    "maker_fee_bps": -0.2,
+    "taker_fee_bps": 2.5,
+    "funding_rate_avg": -9.1132e-6,
+    "funding_rate_volatility": 0.0001,
+    "min_profitable_move_bps": 3.0,
+    "slippage_estimate_1k": 3.3814843996476672e-6,
+    "slippage_estimate_10k": 0.000033814843996476676
+  },
+  "exit_profile": {
+    "time_stop_sec": 120,
+    "vol_decay_threshold": 0.7,
+    "spread_widen_threshold": 3.0,
+    "micro_reversion_zscore": 0.6,
+    "impulse_magnitude_exit": 0.002,
+    "typical_holding_time_ms": 28768
+  },
+  "microstructure_features": {
+    "avg_tick_gap_ms": 575.3683863705005,
+    "quantum_step_prob": 0.0,
+    "side_bias": -0.12957025656516297,
+    "avg_trade_size_usd": 6072.871214956084,
+    "whale_execution_style": 1.0,
+    "stationary_score": 0.9999663143329863,
+    "mean_reversion_pressure": 0.2615927419354839,
+    "battle_zone_density_l1_20": 211355.04945157233,
+    "effective_depth_limit": 1,
+    "ghost_liquidity_ratio": 0.046,
+    "micro_price_bias": -0.06478512828258148,
+    "avg_funding_rate": -9.1132e-6,
+    "funding_skew": -0.0169221876292894,
+    "oi_velocity": 0.000019565112212045408,
+    "market_gravity_score": 0.9990423806996659,
+    "realized_vol_ticks": 0.6069424824851808,
+    "entropy_z": 0.2500740556024311,
+    "vola_relative": 0.6069424824851808,
+    "regime_stability": 99.99663143329863,
+    "order_flow_imbalance_avg": 0.6189039331047632,
+    "order_flow_imbalance_std": 0.05,
+    "absorption_efficiency": 0.7,
+    "vpin": 0.2733326097989013,
+    "mlofi": 0.6189039331047632,
+    "price_impact_kyle": 3.3814843996476673e-9,
+    "jump_intensity": 0.0,
+    "inventory_risk_score": 27.333260979890127,
+    "mee_score": 97.67370286302439,
+    "mee_score_normalized": 0.9767370286302439,
+    "vpin_bucket_size_ms": 575
+  }
+}

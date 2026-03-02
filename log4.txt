@@ -1,0 +1,358 @@
+    ✅ Evolution [████████████████████] Abgeschlossen!        0.1317
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.001 mrp=-0.887 ent=0.999 fk=0.640 si=0.187
+Signal  vel=-0.015 acc=-0.012 ofi=0.000 vr=1.502 ld=0.000
+Kyb     harm=0.961 res=1.000 zng=-0.013 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=0.1317 score=0.1317 k=0.639
+    🏅 Memory #2: fit=0.1317 score=0.1317 k=0.614
+    🏅 Memory #3: fit=0.1317 score=0.1317 k=0.601
+   ✅ HYPE | fit=0.1317 | train=4000 | oos=73712
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        0.0861
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.001 mrp=0.064 ent=0.980 fk=0.525 si=0.766
+Signal  vel=0.017 acc=-0.069 ofi=0.000 vr=0.480 ld=0.000
+Kyb     harm=0.985 res=1.000 zng=-0.001 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=0.0861 score=0.0861 k=0.629
+    🏅 Memory #2: fit=0.0861 score=0.0861 k=0.604
+    🏅 Memory #3: fit=0.0861 score=0.0861 k=0.592
+   ✅ ETH | fit=0.0861 | train=4000 | oos=30838
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        0.1008
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.001 mrp=0.491 ent=0.987 fk=0.535 si=0.227
+Signal  vel=0.000 acc=-0.059 ofi=0.000 vr=0.170 ld=0.000
+Kyb     harm=0.924 res=1.000 zng=-0.000 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=0.1008 score=0.1008 k=0.632
+    🏅 Memory #2: fit=0.1008 score=0.1008 k=0.607
+    🏅 Memory #3: fit=0.1008 score=0.1008 k=0.595
+   ✅ SOL | fit=0.1008 | train=4000 | oos=44984
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        0.2940
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.001 mrp=0.607 ent=1.000 fk=0.623 si=0.279
+Signal  vel=-0.015 acc=-0.122 ofi=0.000 vr=0.536 ld=0.000
+Kyb     harm=0.950 res=1.000 zng=0.009 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=0.2940 score=0.2940 k=0.674
+    🏅 Memory #2: fit=0.2940 score=0.2940 k=0.646
+    🏅 Memory #3: fit=0.2940 score=0.2940 k=0.634
+   ✅ VVV | fit=0.2940 | train=4000 | oos=68693
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        0.1279
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.001 mrp=1.057 ent=0.991 fk=0.494 si=0.306
+Signal  vel=0.000 acc=0.012 ofi=0.000 vr=0.334 ld=0.000
+Kyb     harm=0.940 res=1.000 zng=-0.000 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=0.1279 score=0.1279 k=0.625
+    🏅 Memory #2: fit=0.1279 score=0.1279 k=0.602
+    🏅 Memory #3: fit=0.1279 score=0.1279 k=0.590
+   ✅ XRP | fit=0.1279 | train=4000 | oos=35789
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        0.3227
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.000 mrp=-0.672 ent=0.992 fk=0.649 si=0.256
+Signal  vel=-0.012 acc=-0.008 ofi=0.000 vr=0.157 ld=0.000
+Kyb     harm=0.950 res=1.000 zng=-0.008 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=0.3227 score=0.3227 k=0.631
+    🏅 Memory #2: fit=0.3227 score=0.3227 k=0.606
+    🏅 Memory #3: fit=0.3227 score=0.3227 k=0.597
+   ✅ ZRO | fit=0.3227 | train=4000 | oos=54450
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        0.1858
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.000 mrp=-0.404 ent=0.997 fk=0.644 si=0.177
+Signal  vel=-0.033 acc=0.010 ofi=0.000 vr=0.106 ld=0.000
+Kyb     harm=0.960 res=1.000 zng=-0.013 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=0.1858 score=0.1858 k=0.651
+    🏅 Memory #2: fit=0.1858 score=0.1858 k=0.624
+    🏅 Memory #3: fit=0.1858 score=0.1858 k=0.612
+   ✅ SUI | fit=0.1858 | train=4000 | oos=62891
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        0.4495
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.001 mrp=-0.255 ent=0.960 fk=0.549 si=1.000
+Signal  vel=0.000 acc=0.000 ofi=0.000 vr=0.443 ld=0.000
+Kyb     harm=0.935 res=1.000 zng=0.000 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=0.4500 score=0.4500 k=0.500
+    🏅 Memory #2: fit=0.4495 score=0.4495 k=0.728
+    🏅 Memory #3: fit=0.4495 score=0.4495 k=0.695
+   ✅ PUMP | fit=0.4495 | train=4000 | oos=19533
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        0.2381
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.001 mrp=1.617 ent=1.000 fk=0.519 si=1.000
+Signal  vel=-0.097 acc=-0.097 ofi=0.000 vr=0.548 ld=0.000
+Kyb     harm=0.967 res=1.000 zng=0.158 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=0.2381 score=0.2381 k=0.633
+    🏅 Memory #2: fit=0.2381 score=0.2381 k=0.608
+    🏅 Memory #3: fit=0.2381 score=0.2381 k=0.598
+   ✅ NEAR | fit=0.2381 | train=4000 | oos=26436
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        0.2432
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.000 mrp=0.431 ent=0.988 fk=0.694 si=1.000
+Signal  vel=0.007 acc=0.015 ofi=0.000 vr=0.123 ld=0.000
+Kyb     harm=0.959 res=1.000 zng=-0.003 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=0.2432 score=0.2432 k=0.678
+    🏅 Memory #2: fit=0.2432 score=0.2432 k=0.649
+    🏅 Memory #3: fit=0.2432 score=0.2432 k=0.636
+   ✅ WLFI | fit=0.2432 | train=4000 | oos=21745
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        0.1381
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.000 mrp=-0.845 ent=0.997 fk=0.776 si=0.277
+Signal  vel=-0.024 acc=-0.050 ofi=0.000 vr=0.609 ld=0.000
+Kyb     harm=0.958 res=1.000 zng=-0.020 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=0.1381 score=0.1381 k=0.640
+    🏅 Memory #2: fit=0.1381 score=0.1381 k=0.615
+    🏅 Memory #3: fit=0.1381 score=0.1381 k=0.602
+   ✅ ZEC | fit=0.1381 | train=4000 | oos=65078
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        0.2310
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.001 mrp=-0.850 ent=0.998 fk=0.564 si=0.285
+Signal  vel=0.011 acc=-0.017 ofi=0.000 vr=0.352 ld=0.000
+Kyb     harm=0.951 res=1.000 zng=0.010 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=0.2310 score=0.2310 k=0.529
+    🏅 Memory #2: fit=0.2310 score=0.2310 k=0.527
+    🏅 Memory #3: fit=0.2310 score=0.2310 k=0.512
+   ✅ FARTCOIN | fit=0.2310 | train=4000 | oos=45042
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        0.2614
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.001 mrp=0.006 ent=1.000 fk=0.720 si=0.335
+Signal  vel=0.011 acc=0.015 ofi=0.000 vr=0.191 ld=0.000
+Kyb     harm=0.952 res=1.000 zng=-0.000 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=0.2614 score=0.2614 k=0.530
+    🏅 Memory #2: fit=0.2614 score=0.2614 k=0.528
+    🏅 Memory #3: fit=0.2614 score=0.2614 k=0.513
+   ✅ DOT | fit=0.2614 | train=4000 | oos=33412
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        0.2399
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.000 mrp=-0.590 ent=1.000 fk=0.645 si=0.265
+Signal  vel=-0.003 acc=-0.013 ofi=0.000 vr=0.403 ld=0.000
+Kyb     harm=0.946 res=1.000 zng=-0.002 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=0.2399 score=0.2399 k=0.648
+    🏅 Memory #2: fit=0.2399 score=0.2399 k=0.622
+    🏅 Memory #3: fit=0.2399 score=0.2399 k=0.610
+   ✅ ADA | fit=0.2399 | train=4000 | oos=30462
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        0.1080
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.000 mrp=-0.416 ent=0.991 fk=1.168 si=0.206
+Signal  vel=-0.012 acc=-0.024 ofi=0.000 vr=0.451 ld=0.000
+Kyb     harm=0.945 res=1.000 zng=-0.005 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=0.1085 score=0.1085 k=0.500
+    🏅 Memory #2: fit=0.1085 score=0.1085 k=0.500
+    🏅 Memory #3: fit=0.1085 score=0.1085 k=0.500
+   ✅ BCH | fit=0.1080 | train=4000 | oos=28901
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        0.2429
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.000 mrp=-0.067 ent=0.989 fk=0.845 si=0.431
+Signal  vel=0.004 acc=0.017 ofi=0.000 vr=0.226 ld=0.000
+Kyb     harm=0.959 res=1.000 zng=0.000 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=0.2429 score=0.2429 k=0.515
+    🏅 Memory #2: fit=0.2429 score=0.2429 k=0.500
+    🏅 Memory #3: fit=0.2429 score=0.2429 k=0.500
+   ✅ LIT | fit=0.2429 | train=4000 | oos=38735
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        0.1611
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.001 mrp=-0.812 ent=1.000 fk=0.641 si=0.283
+Signal  vel=0.052 acc=0.072 ofi=0.000 vr=0.107 ld=0.000
+Kyb     harm=0.963 res=1.000 zng=0.042 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=0.1621 score=0.1621 k=0.500
+    🏅 Memory #2: fit=0.1611 score=0.1611 k=0.566
+    🏅 Memory #3: fit=0.1611 score=0.1611 k=0.548
+   ✅ TAO | fit=0.1611 | train=4000 | oos=39246
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        0.3111
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.002 mrp=-1.607 ent=0.985 fk=0.594 si=0.390
+Signal  vel=0.013 acc=0.000 ofi=0.000 vr=0.644 ld=0.000
+Kyb     harm=0.957 res=1.000 zng=0.020 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=0.3111 score=0.3111 k=0.694
+    🏅 Memory #2: fit=0.3111 score=0.3111 k=0.664
+    🏅 Memory #3: fit=0.3111 score=0.3111 k=0.651
+   ✅ XPL | fit=0.3111 | train=4000 | oos=36239
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        0.2295
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.000 mrp=-0.344 ent=0.993 fk=0.980 si=0.209
+Signal  vel=-0.002 acc=0.023 ofi=0.000 vr=0.206 ld=0.000
+Kyb     harm=0.960 res=1.000 zng=-0.001 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=0.2295 score=0.2295 k=0.660
+    🏅 Memory #2: fit=0.2295 score=0.2295 k=0.633
+    🏅 Memory #3: fit=0.2295 score=0.2295 k=0.621
+   ✅ CRV | fit=0.2295 | train=4000 | oos=27471
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        0.2485
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.001 mrp=1.529 ent=0.964 fk=0.543 si=1.000
+Signal  vel=0.035 acc=0.070 ofi=0.000 vr=0.172 ld=0.000
+Kyb     harm=0.925 res=1.000 zng=-0.054 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=0.2485 score=0.2485 k=0.530
+    🏅 Memory #2: fit=0.2485 score=0.2485 k=0.527
+    🏅 Memory #3: fit=0.2485 score=0.2485 k=0.512
+   ✅ kPEPE | fit=0.2485 | train=4000 | oos=27270
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        0.2285
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.001 mrp=1.670 ent=0.995 fk=0.598 si=0.368
+Signal  vel=-0.021 acc=-0.042 ofi=0.000 vr=0.454 ld=0.000
+Kyb     harm=0.999 res=1.000 zng=0.035 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=0.2285 score=0.2285 k=0.645
+    🏅 Memory #2: fit=0.2285 score=0.2285 k=0.620
+    🏅 Memory #3: fit=0.2285 score=0.2285 k=0.608
+   ✅ BERA | fit=0.2285 | train=4000 | oos=15278
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        0.2290
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.000 mrp=-0.107 ent=0.997 fk=0.532 si=1.000
+Signal  vel=-0.009 acc=-0.000 ofi=0.000 vr=0.708 ld=0.000
+Kyb     harm=0.950 res=1.000 zng=-0.001 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=0.2290 score=0.2290 k=0.558
+    🏅 Memory #2: fit=0.2290 score=0.2290 k=0.540
+    🏅 Memory #3: fit=0.2290 score=0.2290 k=0.536
+   ✅ AAVE | fit=0.2290 | train=4000 | oos=40484
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        0.1481
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.000 mrp=-0.075 ent=0.991 fk=0.571 si=1.000
+Signal  vel=-0.003 acc=-0.003 ofi=0.000 vr=0.290 ld=0.000
+Kyb     harm=0.939 res=1.000 zng=-0.000 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=0.1481 score=0.1481 k=0.642
+    🏅 Memory #2: fit=0.1481 score=0.1481 k=0.617
+    🏅 Memory #3: fit=0.1481 score=0.1481 k=0.604
+   ✅ INJ | fit=0.1481 | train=4000 | oos=21237
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        0.2064
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.000 mrp=0.110 ent=1.000 fk=0.664 si=0.361
+Signal  vel=0.000 acc=0.003 ofi=0.000 vr=0.451 ld=0.000
+Kyb     harm=0.942 res=1.000 zng=-0.000 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=0.2064 score=0.2064 k=0.641
+    🏅 Memory #2: fit=0.2064 score=0.2064 k=0.616
+    🏅 Memory #3: fit=0.2064 score=0.2064 k=0.604
+   ✅ UNI | fit=0.2064 | train=4000 | oos=38347
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        0.1775
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.000 mrp=-0.634 ent=0.997 fk=0.750 si=0.365
+Signal  vel=0.007 acc=-0.003 ofi=0.000 vr=0.860 ld=0.000
+Kyb     harm=0.951 res=1.000 zng=0.004 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=0.1775 score=0.1775 k=0.581
+    🏅 Memory #2: fit=0.1775 score=0.1775 k=0.561
+    🏅 Memory #3: fit=0.1775 score=0.1775 k=0.555
+   ✅ AVAX | fit=0.1775 | train=4000 | oos=43716
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        0.3347
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.001 mrp=1.139 ent=1.000 fk=0.914 si=0.352
+Signal  vel=0.004 acc=0.020 ofi=0.000 vr=1.099 ld=0.000
+Kyb     harm=0.962 res=1.000 zng=-0.005 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=0.3347 score=0.3347 k=0.650
+    🏅 Memory #2: fit=0.3347 score=0.3347 k=0.623
+    🏅 Memory #3: fit=0.3347 score=0.3347 k=0.613
+   ✅ GRASS | fit=0.3347 | train=4000 | oos=68745
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.001 mrp=1.139 ent=1.000 fk=0.914 si=0.352
+Signal  vel=0.004 acc=0.020 ofi=0.000 vr=1.099 ld=0.000
+Kyb     harm=0.962 res=1.000 zng=-0.005 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=0.3347 score=0.3347 k=0.650
+    🏅 Memory #2: fit=0.3347 score=0.3347 k=0.623
+    🏅 Memory #3: fit=0.3347 score=0.3347 k=0.613
+   ✅ GRASS | fit=0.3347 | train=4000 | oos=68745
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        0.2169
+    📡 Registry Gate: 0.4008 (Var: 0.0000)
+Regime  stat=0.011 mrp=4.575 ent=1.000 fk=0.917 si=0.357
+Signal  vel=-6.842 acc=-6.842 ofi=0.000 vr=1.994 ld=0.000
+Kyb     harm=0.973 res=1.000 zng=31.301 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=0.2169 score=0.2169 k=0.614
+    🏅 Memory #2: fit=0.2169 score=0.2169 k=0.604
+    🏅 Memory #3: fit=0.2169 score=0.2169 k=0.583
+   ✅ FIL | fit=0.2169 | train=3339 | oos=2227
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        0.1523
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.001 mrp=-1.021 ent=0.993 fk=0.640 si=0.283
+Signal  vel=0.021 acc=0.034 ofi=0.000 vr=0.212 ld=0.000
+Kyb     harm=0.955 res=1.000 zng=0.022 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=0.1523 score=0.1523 k=0.643
+    🏅 Memory #2: fit=0.1523 score=0.1523 k=0.618
+    🏅 Memory #3: fit=0.1523 score=0.1523 k=0.605
+   ✅ DOGE | fit=0.1523 | train=4000 | oos=59999
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        0.1884
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.000 mrp=-1.040 ent=0.994 fk=0.628 si=1.000
+Signal  vel=0.000 acc=-0.004 ofi=0.000 vr=1.129 ld=0.000
+Kyb     harm=0.944 res=1.000 zng=0.000 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=0.1884 score=0.1884 k=0.637
+    🏅 Memory #2: fit=0.1884 score=0.1884 k=0.612
+    🏅 Memory #3: fit=0.1884 score=0.1884 k=0.601
+   ✅ XLM | fit=0.1884 | train=4000 | oos=22340
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        0.2035
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.001 mrp=-0.619 ent=0.999 fk=2.296 si=0.412
+Signal  vel=0.015 acc=0.023 ofi=0.000 vr=0.307 ld=0.000
+Kyb     harm=0.956 res=1.000 zng=0.009 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=0.2035 score=0.2035 k=0.514
+    🏅 Memory #2: fit=0.2035 score=0.2035 k=0.500
+    🏅 Memory #3: fit=0.2035 score=0.2035 k=0.500
+   ✅ MON | fit=0.2035 | train=4000 | oos=14706
+    ⏳ Starte parallele MEE-Kybernetik (Kerne: 12)...
+    ✅ Evolution [████████████████████] Abgeschlossen!        0.1624
+    📡 Registry Gate: 0.0000 (Var: 0.0000)
+Regime  stat=0.000 mrp=-0.938 ent=0.967 fk=2.633 si=0.305
+Signal  vel=-0.023 acc=-0.007 ofi=0.000 vr=0.334 ld=0.000
+Kyb     harm=0.962 res=1.000 zng=-0.022 rst=0.000
+Risk    slip=0.0000 ghost=0.000 tau=0.992
+    🏅 Memory #1: fit=0.1624 score=0.1624 k=0.579
+    🏅 Memory #2: fit=0.1624 score=0.1624 k=0.572
+    🏅 Memory #3: fit=0.1624 score=0.1624 k=0.564
+   ✅ STABLE | fit=0.1624 | train=4000 | oos=8876
+📊 DATA-HORIZON: 8 Assets qualifiziert → Top 8 selektiert
+
+🚀 Starte kybernetische Überwachung (144829 OOS-Events)...
+
+=======================================================
+🏆 FINAL DEEP FUSION RESULT: $100.00 (Net: $0.00)
+📊 W/L: 0/0 | Rejects: 105209
+⏱️ Runtime: 1493.49s
+=======================================================

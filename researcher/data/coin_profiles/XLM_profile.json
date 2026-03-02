@@ -1,0 +1,134 @@
+{
+  "symbol": "XLM",
+  "exchange": "Hyperliquid",
+  "instrument_type": "Perp",
+  "precision": {
+    "price_decimals": 6,
+    "size_decimals": 0,
+    "min_tick": 1e-6,
+    "min_size": 1.0
+  },
+  "liquidity_profile": {
+    "avg_spread_pct": 0.0010257457582336434,
+    "spread_volatility": 0.0001,
+    "orderbook_elasticity": 0.8,
+    "slippage_per_10k_usd": 0.000029959423498499302,
+    "stop_run_susceptibility": 0.0389908256880734
+  },
+  "movement_profile": {
+    "optimal_raster": 0.0001,
+    "median_impulse_size": 0.0005,
+    "impulse_frequency": 0.2939334637964775,
+    "mean_reversion_strength": 0.3767441860465116,
+    "reversion_delay_ms": 20031
+  },
+  "volatility_profile": {
+    "realized_vol_1s": 1.0,
+    "realized_vol_10s": 3.16,
+    "volatility_of_volatility": 0.1,
+    "volatility_regime_flip_rate": 0.05
+  },
+  "orderflow_profile": {
+    "imbalance_persistence": 0.6,
+    "absorption_efficiency": 0.7,
+    "micro_price_lead": 0.5,
+    "aggressive_fill_ratio": 0.3,
+    "measured_fill_rate": 0.0
+  },
+  "entropy_profile": {
+    "entropy_mean": 0.618033988768953,
+    "entropy_std": 0.1,
+    "entropy_spike_frequency": 0.01,
+    "entropy_max_safe": 2.0
+  },
+  "time_profile": {
+    "sampling_frequency_ms": 10015,
+    "median_trade_duration_sec": 30,
+    "max_edge_duration_sec": 120,
+    "momentum_half_life_sec": 15
+  },
+  "regime_profile": {
+    "oscillatory_probability": 0.9994961794124142,
+    "trending_probability": 0.0005038205875858015,
+    "fragmented_probability": 0.1,
+    "regime_transition_frequency": 0.01,
+    "transition_matrix": {
+      "Fragmented_to_Expansive": 0.5,
+      "Expansive_to_Fragmented": 0.11538461538461539,
+      "Fragmented_to_Oscillatory": 0.5,
+      "Expansive_to_Oscillatory": 0.8846153846153846,
+      "Oscillatory_to_Expansive": 0.96,
+      "Oscillatory_to_Fragmented": 0.04
+    }
+  },
+  "risk_dynamics": {
+    "edge_failure_speed": 0.8,
+    "typical_adverse_excursion": 0.001,
+    "hard_stop_pct": 0.005,
+    "circuit_breaker_active": false
+  },
+  "strategy_bias": {
+    "z_nrg_bias": 0.0,
+    "long_preference": 0.5,
+    "short_preference": 0.6
+  },
+  "allocation": {
+    "capital_weight": 0.5991083168562864,
+    "max_concurrent_positions": 3,
+    "expected_fill_rate": 0.14696673189823875
+  },
+  "meta": {
+    "research_version": "3.0.8-Border-Control",
+    "last_updated": 1772373559775,
+    "confidence_score": 1.0
+  },
+  "cost_profile": {
+    "maker_fee_bps": -0.2,
+    "taker_fee_bps": 2.5,
+    "funding_rate_avg": -8.416e-7,
+    "funding_rate_volatility": 0.0001,
+    "min_profitable_move_bps": 3.0,
+    "slippage_estimate_1k": 2.9959423498499304e-6,
+    "slippage_estimate_10k": 0.000029959423498499302
+  },
+  "exit_profile": {
+    "time_stop_sec": 120,
+    "vol_decay_threshold": 0.7,
+    "spread_widen_threshold": 3.0,
+    "micro_reversion_zscore": 0.6,
+    "impulse_magnitude_exit": 0.002,
+    "typical_holding_time_ms": 500782
+  },
+  "microstructure_features": {
+    "avg_tick_gap_ms": 10015.653465346535,
+    "quantum_step_prob": 0.2939334637964775,
+    "side_bias": -0.22009218008231998,
+    "avg_trade_size_usd": 242.89503786776248,
+    "whale_execution_style": 1.0,
+    "stationary_score": 0.9994961794124142,
+    "mean_reversion_pressure": 0.3767441860465116,
+    "battle_zone_density_l1_20": 9698.630505825688,
+    "effective_depth_limit": 2,
+    "ghost_liquidity_ratio": 0.0389908256880734,
+    "micro_price_bias": -0.11004609004115999,
+    "avg_funding_rate": -8.416e-7,
+    "funding_skew": 5.421010862427525e-16,
+    "oi_velocity": -3.2906910232910687e-6,
+    "market_gravity_score": 0.9996755422448931,
+    "realized_vol_ticks": 1.0,
+    "entropy_z": 0.618033988768953,
+    "vola_relative": 1.0,
+    "regime_stability": 99.94961794124141,
+    "order_flow_imbalance_avg": -0.0016736023377122778,
+    "order_flow_imbalance_std": 0.05,
+    "absorption_efficiency": 0.7,
+    "vpin": 0.5253770823012055,
+    "mlofi": -0.0016736023377122778,
+    "price_impact_kyle": 2.9959423498499302e-9,
+    "jump_intensity": 0.2939334637964775,
+    "inventory_risk_score": 52.53770823012055,
+    "mee_score": 59.910831685628644,
+    "mee_score_normalized": 0.5991083168562864,
+    "vpin_bucket_size_ms": 10015
+  }
+}

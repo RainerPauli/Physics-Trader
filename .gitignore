@@ -1,0 +1,10 @@
+﻿**/target/
+**/*.pdb
+**/*.exe
+**/*.d
+*.db
+*.db-journal
+*.csv
+.env
+.ipynb_checkpoints/
+__pycache__/

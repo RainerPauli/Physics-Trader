@@ -1,0 +1,130 @@
+{
+  "symbol": "WLFI",
+  "exchange": "Hyperliquid",
+  "instrument_type": "Perp",
+  "precision": {
+    "price_decimals": 6,
+    "size_decimals": 0,
+    "min_tick": 1e-6,
+    "min_size": 1.0
+  },
+  "liquidity_profile": {
+    "avg_spread_pct": 0.0005443777883972795,
+    "spread_volatility": 0.0001,
+    "orderbook_elasticity": 0.8,
+    "slippage_per_10k_usd": 3.215413075591529e-6,
+    "stop_run_susceptibility": 0.050761421319796954
+  },
+  "movement_profile": {
+    "optimal_raster": 0.0001,
+    "median_impulse_size": 0.0005,
+    "impulse_frequency": 0.2355145575093687,
+    "mean_reversion_strength": 0.504424778761062,
+    "reversion_delay_ms": 8471
+  },
+  "volatility_profile": {
+    "realized_vol_1s": 1.0,
+    "realized_vol_10s": 3.16,
+    "volatility_of_volatility": 0.1,
+    "volatility_regime_flip_rate": 0.05
+  },
+  "orderflow_profile": {
+    "imbalance_persistence": 0.6,
+    "absorption_efficiency": 0.7,
+    "micro_price_lead": 0.5,
+    "aggressive_fill_ratio": 0.3,
+    "measured_fill_rate": 0.0
+  },
+  "entropy_profile": {
+    "entropy_mean": 0.618033988768953,
+    "entropy_std": 0.1,
+    "entropy_spike_frequency": 0.01,
+    "entropy_max_safe": 2.0
+  },
+  "time_profile": {
+    "sampling_frequency_ms": 4235,
+    "median_trade_duration_sec": 30,
+    "max_edge_duration_sec": 120,
+    "momentum_half_life_sec": 15
+  },
+  "regime_profile": {
+    "oscillatory_probability": 0.9996397894995133,
+    "trending_probability": 0.0003602105004867351,
+    "fragmented_probability": 0.1,
+    "regime_transition_frequency": 0.01,
+    "transition_matrix": {
+      "Expansive_to_Oscillatory": 1.0,
+      "Oscillatory_to_Expansive": 1.0
+    }
+  },
+  "risk_dynamics": {
+    "edge_failure_speed": 0.8,
+    "typical_adverse_excursion": 0.001,
+    "hard_stop_pct": 0.005,
+    "circuit_breaker_active": false
+  },
+  "strategy_bias": {
+    "z_nrg_bias": 0.0,
+    "long_preference": 0.5,
+    "short_preference": 0.6
+  },
+  "allocation": {
+    "capital_weight": 0.8303947456967526,
+    "max_concurrent_positions": 3,
+    "expected_fill_rate": 0.11775727875468435
+  },
+  "meta": {
+    "research_version": "3.0.8-Border-Control",
+    "last_updated": 1772373512685,
+    "confidence_score": 1.0
+  },
+  "cost_profile": {
+    "maker_fee_bps": -0.2,
+    "taker_fee_bps": 2.5,
+    "funding_rate_avg": 0.0000125,
+    "funding_rate_volatility": 0.0001,
+    "min_profitable_move_bps": 3.0,
+    "slippage_estimate_1k": 3.215413075591529e-7,
+    "slippage_estimate_10k": 3.215413075591529e-6
+  },
+  "exit_profile": {
+    "time_stop_sec": 120,
+    "vol_decay_threshold": 0.7,
+    "spread_widen_threshold": 3.0,
+    "micro_reversion_zscore": 0.6,
+    "impulse_magnitude_exit": 0.002,
+    "typical_holding_time_ms": 211795
+  },
+  "microstructure_features": {
+    "avg_tick_gap_ms": 4235.913580246914,
+    "quantum_step_prob": 0.2355145575093687,
+    "side_bias": -0.24966577257955808,
+    "avg_trade_size_usd": 618.4190260259368,
+    "whale_execution_style": 1.0,
+    "stationary_score": 0.9996397894995133,
+    "mean_reversion_pressure": 0.504424778761062,
+    "battle_zone_density_l1_20": 18978.330920823355,
+    "effective_depth_limit": 2,
+    "ghost_liquidity_ratio": 0.050761421319796954,
+    "micro_price_bias": -0.12483288628977904,
+    "avg_funding_rate": 0.0000125,
+    "funding_skew": 0.0050170450890850895,
+    "oi_velocity": -1.9627786786916658e-7,
+    "market_gravity_score": 0.9999373442344675,
+    "realized_vol_ticks": 1.0,
+    "entropy_z": 0.618033988768953,
+    "vola_relative": 1.0,
+    "regime_stability": 99.96397894995133,
+    "order_flow_imbalance_avg": 0.2313855777660812,
+    "order_flow_imbalance_std": 0.05,
+    "absorption_efficiency": 0.7,
+    "vpin": 0.558346075368446,
+    "mlofi": 0.2313855777660812,
+    "price_impact_kyle": 3.215413075591529e-10,
+    "jump_intensity": 0.2355145575093687,
+    "inventory_risk_score": 55.83460753684461,
+    "mee_score": 83.03947456967526,
+    "mee_score_normalized": 0.8303947456967526,
+    "vpin_bucket_size_ms": 4235
+  }
+}
